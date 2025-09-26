@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phoenix Homes Real Estate | Luxury Properties in Dubai</title>
+    <meta name="description" content="Phoenix Homes Real Estate is a premier luxury real estate agency in Dubai, offering exclusive properties and personalized service.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="Phoenix Homes Real Estate Logo">
+                </a>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="pages/properties.html" class="nav-link">Properties</a></li>
+                    <li class="nav-item"><a href="pages/about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="pages/team.html" class="nav-link">Our Team</a></li>
+                    <li class="nav-item"><a href="pages/blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="pages/contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="mobile-nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <img src="assets/images/hero-bg.jpg" alt="Luxury Dubai Property" class="hero-bg">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Discover Luxury Living in Dubai</h1>
+                <p class="hero-subtitle">Phoenix Homes Real Estate offers exclusive properties and personalized service to help you find your dream home.</p>
+                <div class="hero-buttons">
+                    <a href="pages/properties.html" class="btn btn-gold">Explore Properties</a>
+                    <a href="pages/contact.html" class="btn btn-outline-gold">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Search Section -->
+    <section class="section property-search">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Find Your Dream Property</h2>
+                <p>Use our advanced search to find the perfect property that matches your requirements.</p>
+            </div>
+            
+            <div class="search-form">
+                <div class="row">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="form-group">
+                            <label for="property-type">Property Type</label>
+                            <select id="property-type" class="form-control property-filter filter-type">
+                                <option value="all">All Types</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="villa">Villa</option>
+                                <option value="penthouse">Penthouse</option>
+                                <option value="townhouse">Townhouse</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="form-group">
+                            <label for="property-location">Location</label>
+                            <select id="property-location" class="form-control property-filter filter-location">
+                                <option value="all">All Locations</option>
+                                <option value="palm-jumeirah">Palm Jumeirah</option>
+                                <option value="downtown-dubai">Downtown Dubai</option>
+                                <option value="dubai-marina">Dubai Marina</option>
+                                <option value="emirates-hills">Emirates Hills</option>
+                                <option value="dubai-hills">Dubai Hills</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-2">
+                        <div class="form-group">
+                            <label for="property-bedrooms">Bedrooms</label>
+                            <select id="property-bedrooms" class="form-control property-filter filter-bedrooms">
+                                <option value="all">Any</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                                <option value="4">4+</option>
+                                <option value="5">5+</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-2">
+                        <div class="form-group">
+                            <label for="property-price">Price Range</label>
+                            <select id="property-price" class="form-control property-filter filter-price">
+                                <option value="all">Any</option>
+                                <option value="1000000">Up to 1M AED</option>
+                                <option value="5000000">Up to 5M AED</option>
+                                <option value="10000000">Up to 10M AED</option>
+                                <option value="20000000">Up to 20M AED</option>
+                                <option value="50000000">Up to 50M AED</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-12 col-lg-2">
+                        <div class="form-group">
+                            <label>&nbsp;</label>
+                            <button type="button" class="btn btn-primary btn-block">Search</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section class="section featured-properties">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Featured Properties</h2>
+                <p>Explore our handpicked selection of luxury properties in Dubai's most prestigious locations.</p>
+            </div>
+            
+            <div class="row">
+                <!-- Property 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="property-card" data-type="villa" data-location="emirates-hills" data-bedrooms="6" data-price="45000000">
+                        <div class="property-image">
+                            <img src="assets/images/property-1.jpg" alt="Luxury Villa in Emirates Hills">
+                            <div class="property-tag">For Sale</div>
+                            <div class="property-price">45,000,000 AED</div>
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">Luxury Villa in Emirates Hills</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Emirates Hills, Dubai</span>
+                            </div>
+                            <div class="property-features">
+                                <div class="property-feature">
+                                    <i class="fas fa-bed"></i>
+                                    <span>6 Bedrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-bath"></i>
+                                    <span>7 Bathrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <span>15,000 sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="property-card" data-type="penthouse" data-location="downtown-dubai" data-bedrooms="4" data-price="28000000">
+                        <div class="property-image">
+                            <img src="assets/images/property-2.jpg" alt="Luxury Penthouse in Downtown Dubai">
+                            <div class="property-tag">For Sale</div>
+                            <div class="property-price">28,000,000 AED</div>
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">Luxury Penthouse in Downtown</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Downtown Dubai</span>
+                            </div>
+                            <div class="property-features">
+                                <div class="property-feature">
+                                    <i class="fas fa-bed"></i>
+                                    <span>4 Bedrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-bath"></i>
+                                    <span>5 Bathrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <span>7,500 sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="property-card" data-type="apartment" data-location="palm-jumeirah" data-bedrooms="3" data-price="12000000">
+                        <div class="property-image">
+                            <img src="assets/images/property-3.jpg" alt="Beachfront Apartment in Palm Jumeirah">
+                            <div class="property-tag">For Sale</div>
+                            <div class="property-price">12,000,000 AED</div>
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">Beachfront Apartment</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Palm Jumeirah, Dubai</span>
+                            </div>
+                            <div class="property-features">
+                                <div class="property-feature">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 Bedrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-bath"></i>
+                                    <span>4 Bathrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <span>3,200 sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="pages/properties.html" class="btn btn-outline">View All Properties</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="assets/images/about-img.jpg" alt="About Phoenix Homes Real Estate" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h2>About Phoenix Homes Real Estate</h2>
+                        <p>Phoenix Homes Real Estate is a premier luxury real estate agency based in Dubai. We specialize in high-end properties across the city's most prestigious locations.</p>
+                        <p>Our mission is to create the most refined and elite estate agency in the Middle East, based on honesty, integrity, and hard work. We are committed to providing exceptional service to our clients, helping them find their dream homes or make sound investment decisions.</p>
+                        <p>With our team of experienced professionals, we offer personalized service tailored to meet the unique needs of each client. Whether you're looking to buy, sell, or rent a property, we are here to guide you through every step of the process.</p>
+                        <a href="pages/about.html" class="btn btn-gold">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Our Services</h2>
+                <p>We offer a comprehensive range of real estate services to meet all your property needs.</p>
+            </div>
+            
+            <div class="row">
+                <!-- Service 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Property Sales</h3>
+                        <p>We help you find the perfect property that meets all your requirements and fits your budget. Our team will guide you through the entire buying process.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h3>Property Rentals</h3>
+                        <p>Looking for a rental property? We have a wide range of options available, from apartments to villas, in Dubai's most sought-after locations.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Property Investment</h3>
+                        <p>Our investment specialists can help you identify lucrative investment opportunities in Dubai's booming real estate market.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Property Management</h3>
+                        <p>We offer comprehensive property management services to ensure your investment is well-maintained and generates optimal returns.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hand-holding-usd"></i>
+                        </div>
+                        <h3>Mortgage Services</h3>
+                        <p>Our mortgage specialists can help you secure the best financing options for your property purchase in Dubai.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <h3>Legal Assistance</h3>
+                        <p>We provide legal assistance for all property transactions, ensuring a smooth and hassle-free process for our clients.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section team-section bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Meet Our Team</h2>
+                <p>Our team of experienced professionals is dedicated to providing exceptional service to our clients.</p>
+            </div>
+            
+            <div class="row">
+                <!-- Team Member 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="assets/images/team-1.jpg" alt="Myles Bush">
+                        </div>
+                        <div class="team-content">
+                            <h3 class="team-name">Myles Bush</h3>
+                            <p class="team-position">Chairman / Co-founder</p>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="assets/images/team-2.jpg" alt="Martin Hyre">
+                        </div>
+                        <div class="team-content">
+                            <h3 class="team-name">Martin Hyre</h3>
+                            <p class="team-position">CEO / Co-founder</p>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="assets/images/team-3.jpg" alt="Nathan Kirkham">
+                        </div>
+                        <div class="team-content">
+                            <h3 class="team-name">Nathan Kirkham</h3>
+                            <p class="team-position">Managing Director</p>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="assets/images/team-4.jpg" alt="Shah Malek">
+                        </div>
+                        <div class="team-content">
+                            <h3 class="team-name">Shah Malek</h3>
+                            <p class="team-position">Head of Sales (Off-Plan)</p>
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="pages/team.html" class="btn btn-outline">View All Team Members</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>What Our Clients Say</h2>
+                <p>Read testimonials from our satisfied clients who have found their dream properties with Phoenix Homes Real Estate.</p>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="row">
+                    <!-- Testimonial 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"Phoenix Homes Real Estate provided exceptional service throughout my property search. Their team was professional, knowledgeable, and attentive to my needs. I found my dream home thanks to their dedication."</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="testimonial-image">
+                                    <img src="assets/images/testimonial-1.jpg" alt="Sarah Johnson">
+                                </div>
+                                <div class="testimonial-info">
+                                    <h4>Sarah Johnson</h4>
+                                    <p>Property Buyer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"I was impressed by the professionalism and expertise of the Phoenix Homes team. They helped me find the perfect investment property in Dubai and guided me through the entire process with ease."</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="testimonial-image">
+                                    <img src="assets/images/testimonial-2.jpg" alt="Michael Chen">
+                                </div>
+                                <div class="testimonial-info">
+                                    <h4>Michael Chen</h4>
+                                    <p>Property Investor</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"Selling my villa through Phoenix Homes was a seamless experience. Their marketing strategy attracted qualified buyers, and they negotiated a great price for my property. Highly recommended!"</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="testimonial-image">
+                                    <img src="assets/images/testimonial-3.jpg" alt="Fatima Al Mansouri">
+                                </div>
+                                <div class="testimonial-info">
+                                    <h4>Fatima Al Mansouri</h4>
+                                    <p>Property Seller</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="section blog-section bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Latest News & Insights</h2>
+                <p>Stay updated with the latest trends and insights in Dubai's real estate market.</p>
+            </div>
+            
+            <div class="row">
+                <!-- Blog Post 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="blog-card">
+                        <div class="blog-image">
+                            <img src="assets/images/blog-1.jpg" alt="Dubai Real Estate Market Trends 2025">
+                            <div class="blog-date">
+                                <span class="day">15</span>
+                                <span class="month">Sep</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">Dubai Real Estate Market Trends 2025</h3>
+                            <p class="blog-excerpt">Explore the latest trends and forecasts for Dubai's dynamic real estate market in 2025, including emerging neighborhoods and investment opportunities.</p>
+                            <a href="pages/blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="blog-card">
+                        <div class="blog-image">
+                            <img src="assets/images/blog-2.jpg" alt="Investing in Off-Plan Properties: Pros and Cons">
+                            <div class="blog-date">
+                                <span class="day">08</span>
+                                <span class="month">Sep</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">Investing in Off-Plan Properties: Pros and Cons</h3>
+                            <p class="blog-excerpt">A comprehensive guide to investing in off-plan properties in Dubai, highlighting the advantages, risks, and factors to consider before making a decision.</p>
+                            <a href="pages/blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="blog-card">
+                        <div class="blog-image">
+                            <img src="assets/images/blog-3.jpg" alt="Luxury Living: Dubai's Most Exclusive Neighborhoods">
+                            <div class="blog-date">
+                                <span class="day">01</span>
+                                <span class="month">Sep</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">Luxury Living: Dubai's Most Exclusive Neighborhoods</h3>
+                            <p class="blog-excerpt">Discover Dubai's most prestigious residential areas, featuring world-class amenities, stunning architecture, and unparalleled lifestyle offerings.</p>
+                            <a href="pages/blog-single.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="pages/blog.html" class="btn btn-outline">View All Articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content text-center">
+                <h2>Ready to Find Your Dream Property?</h2>
+                <p>Contact our team of experts today to start your property journey with Phoenix Homes Real Estate.</p>
+                <div class="cta-buttons">
+                    <a href="pages/contact.html" class="btn btn-gold">Contact Us</a>
+                    <a href="pages/properties.html" class="btn btn-outline-gold">Browse Properties</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 col-lg-3">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo-white.png" alt="Phoenix Homes Real Estate Logo">
+                    </div>
+                    <p>Phoenix Homes Real Estate is a premier luxury real estate agency in Dubai, offering exclusive properties and personalized service.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/properties.html">Properties</a></li>
+                        <li><a href="pages/about.html">About Us</a></li>
+                        <li><a href="pages/team.html">Our Team</a></li>
+                        <li><a href="pages/blog.html">Blog</a></li>
+                        <li><a href="pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <h4>Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Property Sales</a></li>
+                        <li><a href="#">Property Rentals</a></li>
+                        <li><a href="#">Property Investment</a></li>
+                        <li><a href="#">Property Management</a></li>
+                        <li><a href="#">Mortgage Services</a></li>
+                        <li><a href="#">Legal Assistance</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <h4>Contact Us</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 15C02 I Rise Tower, Barsha Heights, Dubai, UAE</p>
+                        <p><i class="fas fa-phone"></i> +971 4 584 1033</p>
+                        <p><i class="fas fa-envelope"></i> info@phoenixhomes.ae</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:30 AM - 5:30 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; Phoenix Homes Real Estate 2025. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- JavaScript Files -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

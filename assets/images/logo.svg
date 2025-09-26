@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 200 60">
+  <style>
+    .logo-text { font-family: 'Playfair Display', serif; font-weight: 700; }
+    .tagline { font-family: 'Montserrat', sans-serif; font-weight: 400; font-size: 12px; }
+  </style>
+  <g>
+    <path d="M40,10 L60,30 L50,30 L50,50 L30,50 L30,30 L20,30 Z" fill="#D4AF37"/>
+    <text x="70" y="30" class="logo-text" fill="#1A1A1A">PHOENIX</text>
+    <text x="70" y="45" class="logo-text" fill="#1A1A1A">HOMES</text>
+    <text x="70" y="55" class="tagline" fill="#333333">REAL ESTATE</text>
+  </g>
+</svg>

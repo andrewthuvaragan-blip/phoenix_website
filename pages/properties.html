@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties | Phoenix Homes Real Estate</title>
+    <meta name="description" content="Explore our exclusive portfolio of luxury properties in Dubai's most prestigious locations.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../assets/css/variables.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container container">
+            <div class="logo">
+                <a href="../index.html">
+                    <img src="../assets/images/logo.png" alt="Phoenix Homes Real Estate Logo">
+                </a>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="properties.html" class="nav-link active">Properties</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="team.html" class="nav-link">Our Team</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="mobile-nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <img src="../assets/images/property-header.jpg" alt="Luxury Properties in Dubai" class="page-header-bg">
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Our Properties</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Properties</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Search Section -->
+    <section class="section property-search">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Find Your Dream Property</h2>
+                <p>Use our advanced search to find the perfect property that matches your requirements.</p>
+            </div>
+            
+            <div class="search-form">
+                <div class="row">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="form-group">
+                            <label for="property-type">Property Type</label>
+                            <select id="property-type" class="form-control property-filter filter-type">
+                                <option value="all">All Types</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="villa">Villa</option>
+                                <option value="penthouse">Penthouse</option>
+                                <option value="townhouse">Townhouse</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="form-group">
+                            <label for="property-location">Location</label>
+                            <select id="property-location" class="form-control property-filter filter-location">
+                                <option value="all">All Locations</option>
+                                <option value="palm-jumeirah">Palm Jumeirah</option>
+                                <option value="downtown-dubai">Downtown Dubai</option>
+                                <option value="dubai-marina">Dubai Marina</option>
+                                <option value="emirates-hills">Emirates Hills</option>
+                                <option value="dubai-hills">Dubai Hills</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-2">
+                        <div class="form-group">
+                            <label for="property-bedrooms">Bedrooms</label>
+                            <select id="property-bedrooms" class="form-control property-filter filter-bedrooms">
+                                <option value="all">Any</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                                <option value="4">4+</option>
+                                <option value="5">5+</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-2">
+                        <div class="form-group">
+                            <label for="property-price">Price Range</label>
+                            <select id="property-price" class="form-control property-filter filter-price">
+                                <option value="all">Any</option>
+                                <option value="1000000">Up to 1M AED</option>
+                                <option value="5000000">Up to 5M AED</option>
+                                <option value="10000000">Up to 10M AED</option>
+                                <option value="20000000">Up to 20M AED</option>
+                                <option value="50000000">Up to 50M AED</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-12 col-lg-2">
+                        <div class="form-group">
+                            <label>&nbsp;</label>
+                            <button type="button" class="btn btn-primary btn-block">Search</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section class="section properties-section">
+        <div class="container">
+            <div class="properties-header">
+                <h2>Luxury Properties in Dubai</h2>
+                <div class="properties-sorting">
+                    <label for="sort-properties">Sort By:</label>
+                    <select id="sort-properties" class="form-control">
+                        <option value="newest">Newest</option>
+                        <option value="price-high">Price (High to Low)</option>
+                        <option value="price-low">Price (Low to High)</option>
+                        <option value="bedrooms">Bedrooms</option>
+                        <option value="size">Size</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="row">
+                <!-- Property 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="property-card" data-type="villa" data-location="emirates-hills" data-bedrooms="6" data-price="45000000">
+                        <div class="property-image">
+                            <img src="../assets/images/property-1.jpg" alt="Luxury Villa in Emirates Hills">
+                            <div class="property-tag">For Sale</div>
+                            <div class="property-price">45,000,000 AED</div>
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">Luxury Villa in Emirates Hills</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Emirates Hills, Dubai</span>
+                            </div>
+                            <div class="property-features">
+                                <div class="property-feature">
+                                    <i class="fas fa-bed"></i>
+                                    <span>6 Bedrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-bath"></i>
+                                    <span>7 Bathrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <span>15,000 sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="property-card" data-type="penthouse" data-location="downtown-dubai" data-bedrooms="4" data-price="28000000">
+                        <div class="property-image">
+                            <img src="../assets/images/property-2.jpg" alt="Luxury Penthouse in Downtown Dubai">
+                            <div class="property-tag">For Sale</div>
+                            <div class="property-price">28,000,000 AED</div>
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">Luxury Penthouse in Downtown</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Downtown Dubai</span>
+                            </div>
+                            <div class="property-features">
+                                <div class="property-feature">
+                                    <i class="fas fa-bed"></i>
+                                    <span>4 Bedrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-bath"></i>
+                                    <span>5 Bathrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <span>7,500 sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="property-card" data-type="apartment" data-location="palm-jumeirah" data-bedrooms="3" data-price="12000000">
+                        <div class="property-image">
+                            <img src="../assets/images/property-3.jpg" alt="Beachfront Apartment in Palm Jumeirah">
+                            <div class="property-tag">For Sale</div>
+                            <div class="property-price">12,000,000 AED</div>
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">Beachfront Apartment</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Palm Jumeirah, Dubai</span>
+                            </div>
+                            <div class="property-features">
+                                <div class="property-feature">
+                                    <i class="fas fa-bed"></i>
+                                    <span>3 Bedrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-bath"></i>
+                                    <span>4 Bathrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <span>3,200 sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="property-card" data-type="villa" data-location="dubai-hills" data-bedrooms="5" data-price="18000000">
+                        <div class="property-image">
+                            <img src="../assets/images/property-1.jpg" alt="Modern Villa in Dubai Hills">
+                            <div class="property-tag">For Sale</div>
+                            <div class="property-price">18,000,000 AED</div>
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">Modern Villa in Dubai Hills</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Dubai Hills Estate, Dubai</span>
+                            </div>
+                            <div class="property-features">
+                                <div class="property-feature">
+                                    <i class="fas fa-bed"></i>
+                                    <span>5 Bedrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-bath"></i>
+                                    <span>6 Bathrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <span>10,000 sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="property-card" data-type="apartment" data-location="dubai-marina" data-bedrooms="2" data-price="3500000">
+                        <div class="property-image">
+                            <img src="../assets/images/property-2.jpg" alt="Marina View Apartment">
+                            <div class="property-tag">For Sale</div>
+                            <div class="property-price">3,500,000 AED</div>
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">Marina View Apartment</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Dubai Marina, Dubai</span>
+                            </div>
+                            <div class="property-features">
+                                <div class="property-feature">
+                                    <i class="fas fa-bed"></i>
+                                    <span>2 Bedrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-bath"></i>
+                                    <span>3 Bathrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <span>1,800 sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="property-card" data-type="penthouse" data-location="palm-jumeirah" data-bedrooms="4" data-price="35000000">
+                        <div class="property-image">
+                            <img src="../assets/images/property-3.jpg" alt="Luxury Penthouse in Palm Jumeirah">
+                            <div class="property-tag">For Sale</div>
+                            <div class="property-price">35,000,000 AED</div>
+                        </div>
+                        <div class="property-content">
+                            <h3 class="property-title">Luxury Penthouse in Palm</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Palm Jumeirah, Dubai</span>
+                            </div>
+                            <div class="property-features">
+                                <div class="property-feature">
+                                    <i class="fas fa-bed"></i>
+                                    <span>4 Bedrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-bath"></i>
+                                    <span>5 Bathrooms</span>
+                                </div>
+                                <div class="property-feature">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <span>6,500 sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination-wrapper">
+                <ul class="pagination">
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item"><a class="page-link" href="#">4</a></li>
+                    <li class="page-item"><a class="page-link" href="#">5</a></li>
+                    <li class="page-item"><a class="page-link" href="#"><i class="fas fa-chevron-right"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content text-center">
+                <h2>Can't Find What You're Looking For?</h2>
+                <p>Contact our team of experts today to help you find your dream property in Dubai.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-gold">Contact Us</a>
+                    <a href="about.html" class="btn btn-outline-gold">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 col-lg-3">
+                    <div class="footer-logo">
+                        <img src="../assets/images/logo-white.png" alt="Phoenix Homes Real Estate Logo">
+                    </div>
+                    <p>Phoenix Homes Real Estate is a premier luxury real estate agency in Dubai, offering exclusive properties and personalized service.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="properties.html">Properties</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <h4>Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Property Sales</a></li>
+                        <li><a href="#">Property Rentals</a></li>
+                        <li><a href="#">Property Investment</a></li>
+                        <li><a href="#">Property Management</a></li>
+                        <li><a href="#">Mortgage Services</a></li>
+                        <li><a href="#">Legal Assistance</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <h4>Contact Us</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 15C02 I Rise Tower, Barsha Heights, Dubai, UAE</p>
+                        <p><i class="fas fa-phone"></i> +971 4 584 1033</p>
+                        <p><i class="fas fa-envelope"></i> info@phoenixhomes.ae</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9:30 AM - 5:30 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; Phoenix Homes Real Estate 2025. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- JavaScript Files -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
